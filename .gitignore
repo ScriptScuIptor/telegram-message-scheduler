@@ -1,0 +1,17 @@
+# Игнорировать файл конфигурации
+config.json
+
+# Игнорировать файл сессии Telethon
+*.session
+*.session-journal
+
+# Игнорировать файлы PyInstaller
+build/
+dist/
+__pycache__/
+*.spec
+
+# Игнорировать Python-кэш
+*.pyc
+*.pyo
+*.pyd
